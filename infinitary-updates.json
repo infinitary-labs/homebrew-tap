@@ -9,11 +9,11 @@
       "sourceCommit": "47b2261d94d66d0f502d27d6295bd7ff020e0c1b"
     },
     "alpha": {
-      "version": "0.8.14-alpha.109",
-      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.14-alpha.109",
-      "downloadUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.14-alpha.109/Infinitary-0.8.14-alpha.109-universal.zip",
-      "sha256": "47c477f72b21a8a21be2de4d961cd58542a6cf26a1e9da35a2b9cd4a3a5ea491",
-      "sourceCommit": "cfedbb526d9ad4ef59a54428be393261247f69ba"
+      "version": "0.8.14-alpha.110",
+      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.14-alpha.110",
+      "downloadUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.14-alpha.110/Infinitary-0.8.14-alpha.110-universal.zip",
+      "sha256": "96135e22020079593c6c91420bb839148d67f52fdd66f4dd6614457ce1d0c8c6",
+      "sourceCommit": "91fe07b140ecf157072a0eef2eff7a31b2becf58"
     }
   }
 }
