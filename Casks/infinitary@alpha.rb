@@ -1,8 +1,8 @@
 cask "infinitary@alpha" do
-  version "0.8.15"
-  sha256 "6760331050a1848efa030cae03fa1293eb014ae3affdd1b38d7d3a08e855071f"
+  version "0.8.16-alpha.129"
+  sha256 "ed14961bd366a5d649821137d664a42261c4efc73e19bf2b045f66046c4a4c80"
 
-  url "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-v#{version}/Infinitary-#{version}-universal.zip"
+  url "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary Alpha"
   desc "Calm desktop first mate that runs AI crew on your own subscriptions"
   homepage "https://getinfinitary.com/"
