@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "targets": {
     "stable": {
-      "version": "0.8.16",
-      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-v0.8.16",
-      "downloadUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-v0.8.16/Infinitary-0.8.16-universal.zip",
-      "sha256": "7338873ce07b78e10756d238c2d62699721fab874ae9d1f84bb375c395d4f921",
-      "sourceCommit": "c9229d1e0a6e202b149d770233681644d402ceb4"
+      "version": "0.8.17",
+      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-v0.8.17",
+      "downloadUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-v0.8.17/Infinitary-0.8.17-universal.zip",
+      "sha256": "7bf236b8fe29ade451129cc310a9180725f0e3b87433e5b75adcce78ff544739",
+      "sourceCommit": "df7f49162c068ef534a0e65dc101cc5d667797e5"
     },
     "alpha": {
-      "version": "0.8.17-alpha.152",
-      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.17-alpha.152",
-      "downloadUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.17-alpha.152/Infinitary-0.8.17-alpha.152-universal.zip",
-      "sha256": "634a0d092e15240028c2b9eb90ae363976e697b4a8b4c158992386b572feae09",
+      "version": "0.8.17",
+      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-v0.8.17",
+      "downloadUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-v0.8.17/Infinitary-0.8.17-universal.zip",
+      "sha256": "7bf236b8fe29ade451129cc310a9180725f0e3b87433e5b75adcce78ff544739",
       "sourceCommit": "df7f49162c068ef534a0e65dc101cc5d667797e5"
     }
   }
