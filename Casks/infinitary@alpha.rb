@@ -59,9 +59,10 @@ cask "infinitary@alpha" do
     set of usage events - the app opening, a first mate turn finishing or
     failing, and how far first-time setup has come, plus, from an iPhone, iPad
     or Android phone paired to it, the phone app opening, being set up, sending
-    a message and answering a card - each with the app version and a random
-    install ID that is tied to nothing about you and resets whenever Diagnostics
-    is turned off and back on, and never anything you typed, so Infinitary Labs,
+    a message and answering a card, and from an Android phone the quality level
+    its crew scene settled at - each with the app version and a random install
+    ID that is tied to nothing about you and resets whenever Diagnostics is
+    turned off and back on, and never anything you typed, so Infinitary Labs,
     Inc. can see how many people use the alpha and where setup gets stuck; the
     app tells you on its first launch, and the Diagnostics switch in Settings
     turns it off. The second goes whatever Diagnostics says: a copy that checks
