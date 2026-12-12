@@ -69,67 +69,67 @@
       }
     },
     "alpha": {
-      "version": "0.8.18-alpha.172",
-      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.18-alpha.172",
-      "sourceCommit": "dc324a9d11b1269046ad07084599cc9bedbb5349",
+      "version": "0.8.18-alpha.173",
+      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.18-alpha.173",
+      "sourceCommit": "eddcf1787204ee2aef6ea03dc30b1343a37157af",
       "systems": {
         "macos": {
           "arm64": {
             "zip": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/Infinitary-0.8.18-alpha.172-universal.zip",
-              "sha256": "99f1a6fe9f98a1f396f089c6b4f9c179d4d7c952a194d03c6b7a96c751b60467"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/Infinitary-0.8.18-alpha.173-universal.zip",
+              "sha256": "1e96367ef7a4558d372f0bbb42b4765ffce35b530da259e5cc6547b3c50677ee"
             }
           },
           "x64": {
             "zip": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/Infinitary-0.8.18-alpha.172-universal.zip",
-              "sha256": "99f1a6fe9f98a1f396f089c6b4f9c179d4d7c952a194d03c6b7a96c751b60467"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/Infinitary-0.8.18-alpha.173-universal.zip",
+              "sha256": "1e96367ef7a4558d372f0bbb42b4765ffce35b530da259e5cc6547b3c50677ee"
             }
           }
         },
         "linux": {
           "x64": {
             "deb": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-0.8.18-alpha.172-linux-amd64.deb",
-              "sha256": "fa0c0ba80d24bdd851809de18c930bd3eecf39df7a63b9c02b3f11a492b9faae"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-0.8.18-alpha.173-linux-amd64.deb",
+              "sha256": "c8a695ed80168bf5f571167d20f085eaab33b49dcb18255c4e08583a2cbc0b1c"
             },
             "rpm": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-0.8.18-alpha.172-linux-x86_64.rpm",
-              "sha256": "117e247597d931ef73fe0869f74703d337a481866f1c1114f9d1426468b39c83"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-0.8.18-alpha.173-linux-x86_64.rpm",
+              "sha256": "423e4061f3738f53e4b9e8377d274be982143fed731ac6cce650bca3a9977c2c"
             },
             "appimage": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-0.8.18-alpha.172-linux-x86_64.AppImage",
-              "sha256": "67a2919b22e081cbd7e4da5831cc0db3876f668e8e8b81cf4da1a6272ca8de80"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-0.8.18-alpha.173-linux-x86_64.AppImage",
+              "sha256": "70603bd034ecb5959c98f613f54149c39c19fc82301b6ba28108b718acae27d8"
             },
             "arch": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-alpha-bin-0.8.18-alpha.172.PKGBUILD",
-              "sha256": "b54253340f1b76bab4943a48d49b1ef3cdb21dd7142013e55d4aca3b0a2e6606"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-alpha-bin-0.8.18-alpha.173.PKGBUILD",
+              "sha256": "b31743bdee310223ed74e99d200a10dd1ca172693cd574484c423c7193ff6438"
             },
             "nix": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-alpha-0.8.18-alpha.172.nix",
-              "sha256": "670613692d660290ba0d00f6b58222d2d3040b5c151cfe79a25d5f9d706794d3"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-alpha-0.8.18-alpha.173.nix",
+              "sha256": "695dfccc259c151fed6e731be7a07de43a85986d13955debebb7b1243e139a62"
             }
           },
           "arm64": {
             "deb": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-0.8.18-alpha.172-linux-arm64.deb",
-              "sha256": "339235c06852b4e284e7944c1f9fdfbf5d1e0addc9f72be5d9b0e11cbbaf7864"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-0.8.18-alpha.173-linux-arm64.deb",
+              "sha256": "1753ca75ec8afa05260c8655eadcb3c95943d96a8d8628edc53c80bbaed9419c"
             },
             "rpm": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-0.8.18-alpha.172-linux-aarch64.rpm",
-              "sha256": "633e466c0cdddf1d147454838b38b0f0e7acae846ca66b53dd49a390c24f9101"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-0.8.18-alpha.173-linux-aarch64.rpm",
+              "sha256": "37b4397b852d19fa9e6c43414e0f20f05c27e3f2513bff9e124264e422e0ac4a"
             },
             "appimage": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-0.8.18-alpha.172-linux-arm64.AppImage",
-              "sha256": "f94cfe1c958e280ce094e050afe2456b17052898c0ae8a48cc8c2cb77f3a9a45"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-0.8.18-alpha.173-linux-arm64.AppImage",
+              "sha256": "a1ec6a66f6d5884dd01eb58068d3821d47c1c0506a70f5239560070dcab5957f"
             },
             "arch": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-alpha-bin-0.8.18-alpha.172-arm64.PKGBUILD",
-              "sha256": "30c74069333e5e4f3c064fdfc728499fb571237367887eb1e3bece7646692a8b"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-alpha-bin-0.8.18-alpha.173-arm64.PKGBUILD",
+              "sha256": "8856098f7c57364333f30e93fe8f76bf02bcc7817431f44a7adc9349d8d67f88"
             },
             "nix": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.172/infinitary-alpha-0.8.18-alpha.172-arm64.nix",
-              "sha256": "d985ff58834f9ce1016ecb14692f4fdd36c4399d9fd5480cf12b17677b3c3a75"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.18-alpha.173/infinitary-alpha-0.8.18-alpha.173-arm64.nix",
+              "sha256": "d708427f12079e4997644029f4b089f459552c0f7516d8e82e8a83efc1c55d09"
             }
           }
         }
