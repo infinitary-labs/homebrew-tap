@@ -1,6 +1,6 @@
 cask "infinitary@alpha" do
-  version "0.8.19-alpha.192"
-  sha256 "466e609a42ca82df066b715032b8f8326577f905fdb99940a2867255f1a1d910"
+  version "0.8.19-alpha.193"
+  sha256 "410305b9f94adf1239a2d7642d3c578e04ad869615dd2fab08f8cecdccac1e69"
 
   url "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v#{version}/Infinitary-#{version}-universal.zip"
   name "Infinitary Alpha"
