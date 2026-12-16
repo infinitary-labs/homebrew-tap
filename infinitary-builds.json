@@ -69,67 +69,67 @@
       }
     },
     "alpha": {
-      "version": "0.8.20-alpha.206",
-      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.20-alpha.206",
-      "sourceCommit": "591b1de5c41ef90f5b82354c9ce037e7a0a28d5f",
+      "version": "0.8.20-alpha.207",
+      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.20-alpha.207",
+      "sourceCommit": "9194a0b6621158d13319593491e8fc785b9c6a10",
       "systems": {
         "macos": {
           "arm64": {
             "zip": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/Infinitary-0.8.20-alpha.206-universal.zip",
-              "sha256": "c1e5b4518d186109f6814da8ece7a315ae24393e1496a1559219b8433609d764"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/Infinitary-0.8.20-alpha.207-universal.zip",
+              "sha256": "18a6ed6a907e6b65e6be6f7676184996036908b81e31b79a2e5ad50ac21c4fd5"
             }
           },
           "x64": {
             "zip": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/Infinitary-0.8.20-alpha.206-universal.zip",
-              "sha256": "c1e5b4518d186109f6814da8ece7a315ae24393e1496a1559219b8433609d764"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/Infinitary-0.8.20-alpha.207-universal.zip",
+              "sha256": "18a6ed6a907e6b65e6be6f7676184996036908b81e31b79a2e5ad50ac21c4fd5"
             }
           }
         },
         "linux": {
           "x64": {
             "deb": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-0.8.20-alpha.206-linux-amd64.deb",
-              "sha256": "a14761607b152b5157d617f7f23bc11d060b22e57cb9fc95346d2d80acbe33d7"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-0.8.20-alpha.207-linux-amd64.deb",
+              "sha256": "b988dd6acd121536a94e1af7484a517e40fc9cf7284ceaa80631f0831605d51c"
             },
             "rpm": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-0.8.20-alpha.206-linux-x86_64.rpm",
-              "sha256": "9ac8565d5028e7482a45a03011725da4993f3f940519e3575670522aab24c4b7"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-0.8.20-alpha.207-linux-x86_64.rpm",
+              "sha256": "b63b580035f3e7e14956ef29d3b193adebb3b5e269d3cc4013c846e657346733"
             },
             "appimage": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-0.8.20-alpha.206-linux-x86_64.AppImage",
-              "sha256": "e9fa00947c0360091e380890c6de51fafe6447fb76b99369693fc1868ec8c5ff"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-0.8.20-alpha.207-linux-x86_64.AppImage",
+              "sha256": "468f35cbcce2447fb1db5eaac5b6a49d1406628ccdb772552e24d9315fc02095"
             },
             "arch": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-alpha-bin-0.8.20-alpha.206.PKGBUILD",
-              "sha256": "e43496f07efa8f77ac4be4f2bfeda058583443ee322190a17c6da34efeb4fcee"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-alpha-bin-0.8.20-alpha.207.PKGBUILD",
+              "sha256": "b08d67227ae1021438e506f8f3fc0a2ca64db3dbc169e24eda6b931ed9be2edf"
             },
             "nix": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-alpha-0.8.20-alpha.206.nix",
-              "sha256": "0d0f4c8efec2293e9b1f020cf324ff86fc2983cb1991f944a0573700969b8583"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-alpha-0.8.20-alpha.207.nix",
+              "sha256": "7682cad431c0812ccfd97d219f8d167df505f81614fcfd1e5aab043be4c50559"
             }
           },
           "arm64": {
             "deb": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-0.8.20-alpha.206-linux-arm64.deb",
-              "sha256": "f6cbc48de1af6a25470988e828bd195a32266e2f7baa20bee9eea94b4216065d"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-0.8.20-alpha.207-linux-arm64.deb",
+              "sha256": "b63dc26b4e7d5ad5f89e154f81cd321f3fd893a1d888de58e52649d490a88c53"
             },
             "rpm": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-0.8.20-alpha.206-linux-aarch64.rpm",
-              "sha256": "7856ab92173c26102a7b574ce9f3cb48e95d9e0e9e652af4351f066899307eb9"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-0.8.20-alpha.207-linux-aarch64.rpm",
+              "sha256": "61d1064256191203895aca01861c88f7fcbd3553d4ecfbbd2994da26c6279c79"
             },
             "appimage": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-0.8.20-alpha.206-linux-arm64.AppImage",
-              "sha256": "cd7560f60b1387cb10e6cff595805b18f8e4eefc45b0d77eddba683082b1d968"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-0.8.20-alpha.207-linux-arm64.AppImage",
+              "sha256": "9dc46fc02573bf558cdd054dad8d6b76cf48f66ce75d525375757ac550fd5316"
             },
             "arch": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-alpha-bin-0.8.20-alpha.206-arm64.PKGBUILD",
-              "sha256": "f9dfd7fe1aac9b8e4659bc2e451c57844e9efe9e874d37d241cf29952e5508f3"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-alpha-bin-0.8.20-alpha.207-arm64.PKGBUILD",
+              "sha256": "6b0213ee74ec009a0836123da80afbbf82a52fd1470bdc014e2355da1983f02a"
             },
             "nix": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.206/infinitary-alpha-0.8.20-alpha.206-arm64.nix",
-              "sha256": "ad80efc692cbaacc512042dbad0be22a6038f633b06ed1838c9a932d7b656a58"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.20-alpha.207/infinitary-alpha-0.8.20-alpha.207-arm64.nix",
+              "sha256": "6e9deec71b855e74ae3961015ca6cdfa5b30f2659b72a4af193176cebfa54f21"
             }
           }
         }
