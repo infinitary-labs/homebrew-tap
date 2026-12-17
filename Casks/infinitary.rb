@@ -55,7 +55,7 @@ cask "infinitary" do
     Infinitary is in alpha: a pre-release build, provided as is, with no
     warranty and no promise that anything stays stable from one build to the
     next. It runs entirely on your Mac against the subscriptions you already pay
-    for. It sends back two things. The first is anonymous diagnostics: a fixed
+    for. It sends back three things. The first is anonymous diagnostics: a fixed
     set of usage events - the app opening, a first mate turn finishing or
     failing, and how far first-time setup has come, plus, from an iPhone, iPad
     or Android phone paired to it, the phone app opening, being set up, sending
@@ -68,11 +68,17 @@ cask "infinitary" do
     turns it off. The second goes whatever Diagnostics says: a copy that checks
     Infinitary’s download server for updates also tells Infinitary Labs, Inc. on
     that check whether it already checked that day and that month, with no ID,
-    so it can count the computers using Infinitary. MIT-licensed builds include
-    their license in the app bundle. The public home for Infinitary’s source
-    code and releases is https://github.com/infinitary-labs/infinitary-apps. The
-    privacy policy is at https://getinfinitary.com/privacy. Feedback is welcome
-    on Discord: https://discord.gg/Wsy2NpnZDu
+    so it can count the computers using Infinitary. The third goes only when you
+    send it: Report on a paired phone tells Infinitary Labs, Inc. that a model
+    wrote something offensive or harmful, with the reason you pick, whether it
+    was a card or a reply, whether your first mate or a crewmate wrote it, the
+    kind of model, the phone's kind and the app version, under a random ID made
+    for that report alone, and never the words or your work. MIT-licensed builds
+    include their license in the app bundle. The public home for Infinitary’s
+    source code and releases is
+    https://github.com/infinitary-labs/infinitary-apps. The privacy policy is at
+    https://getinfinitary.com/privacy. Feedback is welcome on Discord:
+    https://discord.gg/Wsy2NpnZDu
 
     This is the stable channel. To get new versions sooner, with lighter
     checks, switch to the alpha channel; your saved work stays in place:
