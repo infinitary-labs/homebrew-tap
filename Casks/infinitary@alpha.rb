@@ -60,25 +60,27 @@ cask "infinitary@alpha" do
     failing, a card being shared as a link, and how far first-time setup has
     come, plus, from an iPhone, iPad or Android phone paired to it, the phone
     app opening, being set up, sending a message and answering a card, and from
-    an Android phone the quality level its crew scene settled at - each with the
-    app version and a random install ID that is tied to nothing about you and
-    resets whenever Diagnostics is turned off and back on, and never anything
-    you typed, so Infinitary Labs, Inc. can see how many people use the alpha
-    and where setup gets stuck; the app tells you on its first launch, and the
-    Diagnostics switch in Settings turns it off. The second goes only while
-    Diagnostics is on: adding a runbook or panel from Community tells Infinitary
-    Labs, Inc. which item was added, its public ID and nothing else, so its
-    total can be shown to everyone. The third goes whatever Diagnostics says: a
-    copy that checks Infinitary’s download server for updates also tells
-    Infinitary Labs, Inc. on that check whether it already checked that day and
-    that month, with no ID, so it can count the computers using Infinitary. The
-    fourth goes only when you send it: Report on a paired phone tells Infinitary
-    Labs, Inc. that a model wrote something offensive or harmful, with the
-    reason you pick, whether it was a card or a reply, whether your first mate
-    or a crewmate wrote it, the kind of model, the phone's kind and the app
-    version, under a random ID made for that report alone, and never the words
-    or your work. MIT-licensed builds include their license in the app bundle.
-    The public home for Infinitary’s source code and releases is
+    an Android phone its Android version, how the app's last run there ended
+    (fine, crash, native crash, not responding, other or unknown) and the
+    quality level its crew scene settled at - each with the app version and a
+    random install ID that is tied to nothing about you and resets whenever
+    Diagnostics is turned off and back on, and never anything you typed, so
+    Infinitary Labs, Inc. can see how many people use the alpha and where setup
+    gets stuck; the app tells you on its first launch, and the Diagnostics
+    switch in Settings turns it off. The second goes only while Diagnostics is
+    on: adding a runbook or panel from Community tells Infinitary Labs, Inc.
+    which item was added, its public ID and nothing else, so its total can be
+    shown to everyone. The third goes whatever Diagnostics says: a copy that
+    checks Infinitary’s download server for updates also tells Infinitary Labs,
+    Inc. on that check whether it already checked that day and that month, with
+    no ID, so it can count the computers using Infinitary. The fourth goes only
+    when you send it: Report on a paired phone tells Infinitary Labs, Inc. that
+    a model wrote something offensive or harmful, with the reason you pick,
+    whether it was a card or a reply, whether your first mate or a crewmate
+    wrote it, the kind of model, the phone's kind and the app version, under a
+    random ID made for that report alone, and never the words or your work.
+    MIT-licensed builds include their license in the app bundle. The public home
+    for Infinitary’s source code and releases is
     https://github.com/infinitary-labs/infinitary-apps. The privacy policy is at
     https://getinfinitary.com/privacy. Feedback is welcome on Discord:
     https://discord.gg/Wsy2NpnZDu
