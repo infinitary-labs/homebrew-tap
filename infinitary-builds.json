@@ -69,67 +69,67 @@
       }
     },
     "alpha": {
-      "version": "0.8.26-alpha.319",
-      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.26-alpha.319",
-      "sourceCommit": "a89b6b8ee69fd26f13452d51c870c8b491a83fcf",
+      "version": "0.8.26-alpha.320",
+      "releaseUrl": "https://github.com/infinitary-labs/homebrew-tap/releases/tag/infinitary-alpha-v0.8.26-alpha.320",
+      "sourceCommit": "3cf95ba1d2099cdc22649c752d497d16dbd1cba9",
       "systems": {
         "macos": {
           "arm64": {
             "zip": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/Infinitary-0.8.26-alpha.319-universal.zip",
-              "sha256": "86582137d95f8838b767c6df2f6e3acdec4206c17ebe21da56f296346555af6f"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/Infinitary-0.8.26-alpha.320-universal.zip",
+              "sha256": "ec85b3bf4b143cf277a8fcb53fc221cbf116d441ebac6b1dc598b37880aae4f4"
             }
           },
           "x64": {
             "zip": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/Infinitary-0.8.26-alpha.319-universal.zip",
-              "sha256": "86582137d95f8838b767c6df2f6e3acdec4206c17ebe21da56f296346555af6f"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/Infinitary-0.8.26-alpha.320-universal.zip",
+              "sha256": "ec85b3bf4b143cf277a8fcb53fc221cbf116d441ebac6b1dc598b37880aae4f4"
             }
           }
         },
         "linux": {
           "x64": {
             "deb": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-0.8.26-alpha.319-linux-amd64.deb",
-              "sha256": "641391df8f25b1828cfc9b6d6953af9b0e3178fcf1de2dbb63c34c1272d03237"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-0.8.26-alpha.320-linux-amd64.deb",
+              "sha256": "72acde3794aa13bdb6f51c52c21b97cb8de3424c0fc325990d609f2c96ae14cb"
             },
             "rpm": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-0.8.26-alpha.319-linux-x86_64.rpm",
-              "sha256": "97cec2b2bcf4663567efe6b1ef0788a5f6d49f8e15f0145c1f8b146493428166"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-0.8.26-alpha.320-linux-x86_64.rpm",
+              "sha256": "41aba9cf61703d60789b7cb9dbad5e058541c4ccdfb9e99571b1d5b07259e6c8"
             },
             "appimage": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-0.8.26-alpha.319-linux-x86_64.AppImage",
-              "sha256": "eb620730e6cd48921c3b7b99f6d60336f880bec2e2d03b8e0953c6576eef9d59"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-0.8.26-alpha.320-linux-x86_64.AppImage",
+              "sha256": "c432dbdf6b42743965e6d4acc7f7310c160427225407f237c5fea93d17f55518"
             },
             "arch": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-alpha-bin-0.8.26-alpha.319.PKGBUILD",
-              "sha256": "d8e1f80b0dc8cc45d497843edb5cbe4d1303d12b5154b9a3b05b389ac3699b4a"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-alpha-bin-0.8.26-alpha.320.PKGBUILD",
+              "sha256": "3e6c69430b8d2291b8fa13be43d35ae7265525f1f8f1363e60174ec7cbc32d90"
             },
             "nix": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-alpha-0.8.26-alpha.319.nix",
-              "sha256": "bed3f80e2dcd0220e8b391f23318c6e7a5f4147fbe3d367c36c0267a86cdaa87"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-alpha-0.8.26-alpha.320.nix",
+              "sha256": "15bfe07efe3c12a2089eb25b335e51402133fad75269f35a06c57161b05bbd7f"
             }
           },
           "arm64": {
             "deb": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-0.8.26-alpha.319-linux-arm64.deb",
-              "sha256": "e2bd5a3d4438e8ab2f2e46bca15f112c0795393d24d3d92518556d84b7481f1a"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-0.8.26-alpha.320-linux-arm64.deb",
+              "sha256": "377aee10724db59b0f6e96e821f7f5e987b94c8646e6530c0f3d008637bd9c8f"
             },
             "rpm": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-0.8.26-alpha.319-linux-aarch64.rpm",
-              "sha256": "4e9cbb4ecb78950a4cd68bf4238e6c03924b84fa1a03ab94ed4d64306c283cb2"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-0.8.26-alpha.320-linux-aarch64.rpm",
+              "sha256": "1dbb971e5fd23d0f64d955a9fa83738817e975e76c62fc25d955d07c9c20de6c"
             },
             "appimage": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-0.8.26-alpha.319-linux-arm64.AppImage",
-              "sha256": "134c2f54b41c8560eaea190fdefb8459f6269dccff81eeca72d4932f44bdc3f7"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-0.8.26-alpha.320-linux-arm64.AppImage",
+              "sha256": "0e8624969f1a8ac18c58761a9c266177dba5b92ffa9b59a435721140b429ff5a"
             },
             "arch": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-alpha-bin-0.8.26-alpha.319-arm64.PKGBUILD",
-              "sha256": "5f6aab05bff3f37a9066147614bc4ed03d9134f86a39fd0f7406e80759bb1d41"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-alpha-bin-0.8.26-alpha.320-arm64.PKGBUILD",
+              "sha256": "8e3ac88f438a2d7278de80a8136ff8fc72fd73fd4cf04cb98d050985e41186d2"
             },
             "nix": {
-              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.319/infinitary-alpha-0.8.26-alpha.319-arm64.nix",
-              "sha256": "b8dbc7419cc31abf5adbe3ecb70c7ec15f1fdc42585288adb39e8b9d355a95f3"
+              "url": "https://github.com/infinitary-labs/homebrew-tap/releases/download/infinitary-alpha-v0.8.26-alpha.320/infinitary-alpha-0.8.26-alpha.320-arm64.nix",
+              "sha256": "bd220a7c958508dbf3989845b11adb1c81b6b36b34e9498592938e27aa9cb279"
             }
           }
         }
